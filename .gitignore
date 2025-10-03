@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+mlops_versioning_lab/
+data/raw/
+models/*.pkl
+models/*.joblib
+.DS_Store
+*.log
+.ipynb_checkpoints/

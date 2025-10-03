@@ -1,0 +1,19 @@
+stages:
+  generate_data:
+    cmd: python src/generate_data_parametrized.py
+    params:
+      - data_generation
+    outs:
+      - data/processed/dataset.csv
+  
+  train_model:
+    cmd: python src/train_model_parametrized.py
+    deps:
+      - src/train_model_parametrized.py
+      - data/processed/dataset.csv
+    params:
+      - model_training
+    outs:
+      - models/model.pkl
+    metrics:
+      - metrics.json
