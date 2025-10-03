@@ -1,0 +1,5 @@
+outs:
+- md5: dc691837eb0f3a0191dc54f1ec88d8f8
+  size: 196178
+  hash: md5
+  path: synthetic_data.csv

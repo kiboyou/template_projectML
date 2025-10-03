@@ -4,7 +4,8 @@ __pycache__/
 .env
 .venv/
 mlops_versioning_lab/
-data/raw/
+data/raw/*
+!data/raw/*.dvc
 models/*.pkl
 models/*.joblib
 .DS_Store
