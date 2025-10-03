@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/pro/OKM/TEK-UP/3/MLOps/TemplateMLProject/mlruns/446134832378289453/52752bbe9d7341609966a5bf7ac38351/artifacts
+end_time: 1759502347948
+entry_point_name: ''
+experiment_id: '446134832378289453'
+lifecycle_stage: active
+run_id: 52752bbe9d7341609966a5bf7ac38351
+run_name: whimsical-dog-457
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759502342019
+status: 3
+tags: []
+user_id: pro

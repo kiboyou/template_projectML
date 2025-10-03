@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/pro/OKM/TEK-UP/3/MLOps/TemplateMLProject/mlruns/446134832378289453/5aa7a76fd2b447488d52417f2485cefc/artifacts
+end_time: 1759502302494
+entry_point_name: ''
+experiment_id: '446134832378289453'
+lifecycle_stage: active
+run_id: 5aa7a76fd2b447488d52417f2485cefc
+run_name: chill-donkey-930
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759502296395
+status: 3
+tags: []
+user_id: pro

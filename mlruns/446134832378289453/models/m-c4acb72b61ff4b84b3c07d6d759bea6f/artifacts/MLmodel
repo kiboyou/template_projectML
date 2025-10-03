@@ -1,0 +1,22 @@
+artifact_path: file:///Users/pro/OKM/TEK-UP/3/MLOps/TemplateMLProject/mlruns/446134832378289453/models/m-c4acb72b61ff4b84b3c07d6d759bea6f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-c4acb72b61ff4b84b3c07d6d759bea6f
+model_size_bytes: 559543
+model_uuid: m-c4acb72b61ff4b84b3c07d6d759bea6f
+prompts: null
+run_id: 52752bbe9d7341609966a5bf7ac38351
+utc_time_created: '2025-10-03 14:39:02.431871'

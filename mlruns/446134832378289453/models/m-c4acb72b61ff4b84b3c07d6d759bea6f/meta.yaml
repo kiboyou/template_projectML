@@ -1,0 +1,10 @@
+artifact_location: file:///Users/pro/OKM/TEK-UP/3/MLOps/TemplateMLProject/mlruns/446134832378289453/models/m-c4acb72b61ff4b84b3c07d6d759bea6f/artifacts
+creation_timestamp: 1759502342412
+experiment_id: '446134832378289453'
+last_updated_timestamp: 1759502347944
+model_id: m-c4acb72b61ff4b84b3c07d6d759bea6f
+model_type: null
+name: model
+source_run_id: 52752bbe9d7341609966a5bf7ac38351
+status: 2
+status_message: null

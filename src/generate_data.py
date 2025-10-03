@@ -1,7 +1,9 @@
-import pandas as pd
-import numpy as np
-from sklearn.datasets import make_classification
 import os
+
+import numpy as np
+import pandas as pd
+from sklearn.datasets import make_classification
+
 
 def generate_synthetic_data(n_samples=1000, random_state=42):
     """Generate synthetic classification dataset"""
