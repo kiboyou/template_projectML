@@ -11,3 +11,18 @@ models/*.joblib
 .DS_Store
 *.log
 .ipynb_checkpoints/
+# --- standard ---
+node_modules/
+venv/
+env/
+.next/
+dist/
+build/
+out/
+target/
+.env.*
+!.env.example
+.idea/
+~$*
+.pytest_cache/
+mlruns/
